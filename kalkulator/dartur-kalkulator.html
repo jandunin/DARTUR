@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DARTUR — Kalkulator Wycieczek</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="fonty/fonty.css" rel="stylesheet">
 <!-- SheetJS usunięty: kalkulacja budowana serwerowo (Google Sheet w web app), bez zależności od CDN -->
 
 <style>
@@ -2362,7 +2362,7 @@ function printSummary() {
 <meta charset="UTF-8">
 <title>Kalkulacja — ${kierunek} — ${klient}</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+  @import url('${new URL('fonty/fonty.css', location.href).href}');
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: 'Inter', Arial, sans-serif; color: #1a1a2e; background: white; font-size: 13px; }
   .page { max-width: 780px; margin: 0 auto; padding: 32px 36px; }
